@@ -88,6 +88,13 @@ Combined formatting:
 ```bash
 
 ./bin/greet john -c upper -l green -s bold
+
+```
+
+To add more than one name, e.g "John Doe", write the username argument in quotes, e.g
+
+```bash
+./bin/greet "John Doe" -l red
 ```
 
 ## License

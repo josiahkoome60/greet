@@ -2,8 +2,6 @@
 #include "opts.h"
 #include <argp.h>
 
-extern struct argp greet_argp;
-
 int main(int argc, char *argv[]) {
   struct arguments arguments = {
       .t_case = Original, .color = White, .style = Bold, .username = NULL};

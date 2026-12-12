@@ -15,8 +15,8 @@ cmake-build-*/
 *.lib
 
 # Executables
-corrections
-corrections.exe
+greet
+greet.exe
 *.out
 
 # CMake generated files

@@ -24,4 +24,7 @@ struct arguments {
   char *username;
 };
 
+// greet_argp is to be accessed by main.c, but is defined in opts.c
+extern struct argp greet_argp;
+
 #endif
